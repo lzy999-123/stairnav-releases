@@ -1,10 +1,10 @@
 {
-    "versionCode":  5,
-    "versionName":  "2.2.0",
-    "tagName":  "v2.2.0",
-    "changelog":  "首个支持跨网络应用内检查更新的基线版本 v2.2.0",
-    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.2.0/StairNav-v2.2.0.apk",
-    "sha256":  "174595786ae2a6257dbe9589fd52e4bd09ca323f3375dc8e6da1f8a7191830fe",
-    "sizeBytes":  74517808,
-    "publishedAt":  "2026-12-07T09:49:59Z"
+    "versionCode":  6,
+    "versionName":  "2.2.1",
+    "tagName":  "v2.2.1",
+    "changelog":  "1. 修复运动状态下开机导致的陀螺仪零偏污染与航向漂移\n2. 加强U型折返后梯段锁定，修复摆臂切换期误判走廊导致楼层卡死\n3. 同步镜像手性楼梯间横向投影与离线自由建图摆臂抗切分",
+    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.2.1/StairNav-v2.2.1.apk",
+    "sha256":  "21a206b697edf6e280ac4f01d3ab76129d161270b97f11d9ad1a92f330831003",
+    "sizeBytes":  74550824,
+    "publishedAt":  "2026-12-07T12:02:16Z"
 }
