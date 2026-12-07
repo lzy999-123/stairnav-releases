@@ -1,0 +1,10 @@
+{
+    "versionCode":  5,
+    "versionName":  "2.2.0",
+    "tagName":  "v2.2.0",
+    "changelog":  "首个支持跨网络应用内检查更新的基线版本 v2.2.0",
+    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.2.0/StairNav-v2.2.0.apk",
+    "sha256":  "174595786ae2a6257dbe9589fd52e4bd09ca323f3375dc8e6da1f8a7191830fe",
+    "sizeBytes":  74517808,
+    "publishedAt":  "2026-12-07T09:49:59Z"
+}
