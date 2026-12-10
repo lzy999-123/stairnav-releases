@@ -1,10 +1,10 @@
 {
-    "versionCode":  9,
-    "versionName":  "2.3.1",
-    "tagName":  "v2.3.1",
-    "changelog":  "优化运动轨迹描述：新增自然语言概览与关键统计；补全转向/折返步数与连续时间轴；统一楼层与梯段表述（去除跑及负楼层歧义）；修复预设地图回放分段与楼层计算问题。",
-    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.3.1/StairNav-v2.3.1.apk",
-    "sha256":  "6c9338a7a8563cfdbe878599e5922e7093c84fd35e81a00023c8343b59842cb9",
-    "sizeBytes":  19906106,
-    "publishedAt":  "2026-12-10T10:19:55Z"
+    "versionCode":  10,
+    "versionName":  "2.3.2",
+    "tagName":  "v2.3.2",
+    "changelog":  "新增平台及楼梯中途原地转圈抗干扰能力：自由建图支持模360度梯段自动缝合与手性锚定，轨迹描述自动标注转圈圈数；实时导航支持360度转圈状态回滚与平台多圈手性保护。",
+    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.3.2/StairNav-v2.3.2.apk",
+    "sha256":  "aaf9f3a399ba7ab8750d34d7c14285b9766ae699e39581c630aef6f2f4cee1e3",
+    "sizeBytes":  19911250,
+    "publishedAt":  "2026-12-10T10:40:37Z"
 }
