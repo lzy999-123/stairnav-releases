@@ -1,10 +1,10 @@
 {
-    "versionCode":  6,
-    "versionName":  "2.2.1",
-    "tagName":  "v2.2.1",
-    "changelog":  "1. 修复运动状态下开机导致的陀螺仪零偏污染与航向漂移\n2. 加强U型折返后梯段锁定，修复摆臂切换期误判走廊导致楼层卡死\n3. 同步镜像手性楼梯间横向投影与离线自由建图摆臂抗切分",
-    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.2.1/StairNav-v2.2.1.apk",
-    "sha256":  "21a206b697edf6e280ac4f01d3ab76129d161270b97f11d9ad1a92f330831003",
-    "sizeBytes":  74550824,
-    "publishedAt":  "2026-12-07T12:02:16Z"
+    "versionCode":  8,
+    "versionName":  "2.3.0",
+    "tagName":  "v2.3.0",
+    "changelog":  "• 新增灭屏揣兜后台前台服务保活（dataSync + WakeLock），防止锁屏中断传感器采集\n• 升级在线 9 维 Joseph 形式 INS-ESKF、SO(3) 抗圆锥漂移航向与 100 Hz 自动重采样（兼容 400 Hz 机型）\n• 更新姿态无关 6 通道 ONNX 动作识别模型（GroupNorm + 低通垂向包络特征），优化跨姿态与无走廊折返表现\n• 精简 APK 仅保留真机 ARM 架构并启用压缩，体积由 74.55 MB 降至 18.97 MB\n• 加固 OTA 更新安全（远程强制 HTTPS、防重定向降级、分片魔数校验与 SHA-256 校验）与并发稳定性",
+    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.3.0/StairNav-v2.3.0.apk",
+    "sha256":  "577ba1614e8d221d65b97e810af4e0dc709ed4ab9925083e8fa966538458e2ca",
+    "sizeBytes":  19892482,
+    "publishedAt":  "2026-12-10T09:46:19Z"
 }
