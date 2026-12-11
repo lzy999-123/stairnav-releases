@@ -1,10 +1,10 @@
 {
-    "versionCode":  12,
-    "versionName":  "2.3.4",
-    "tagName":  "v2.3.4",
-    "changelog":  "• 修复原地转动手机改变航向角时轨迹误移动、误计步与自由建图误识别楼梯的问题\n• 新增四级防误检步态门控（去重力竖直 ENU 冲击校验、慢/快原地转向与原地翻腕判别、两步起步行确认与 0.30s 短窗快速释放），覆盖三层导航与离线自由建图\n• 优化原地转向及停步转圈期间的 ESKF 零速阻尼（不污染加计零偏）并修复 50Hz 低频传感器同帧双步跳变问题",
-    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.3.4/StairNav-v2.3.4.apk",
-    "sha256":  "e2e17eafb67c73003fe28f73f4faee4542a7f9e9f60dc0fc8371198cb9df61f9",
-    "sizeBytes":  19934622,
-    "publishedAt":  "2026-12-11T03:53:57Z"
+    "versionCode":  13,
+    "versionName":  "2.4.0",
+    "tagName":  "v2.4.0",
+    "changelog":  "• 新增「细轨迹」弱约束模式：支持平地转圈/曲线行走平滑弧线渲染，并在楼梯与走廊内保留靠左、靠右及蛇形走位细节；自由建图自动识别平地转圈并支持一键切换规整/细轨迹对比\n• 全面优化静止防漂移：新增两阶段 ZARU 陀螺零偏收敛（「零偏已校」状态提示）、严格静止航向锁死、剧烈甩动与原地看手机微动防误步门控，以及静止期 AI 上下楼状态冻结\n• 修复手机竖直倾转/揣兜时的 SO(3) 航向万向节极点跳变问题（滞回轴切换），并修复走廊短暂绕行合并导致的航向偏移\n• 使用新增实测负样本与平地数据重训部署 StairNet1D 模型：原地看手机误判上下楼降至 0%，平地来回走动误判从 16.2% 降至 2.0%，兼顾 5F↔1F/3F 楼梯高精度闭合",
+    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.4.0/StairNav-v2.4.0.apk",
+    "sha256":  "ffeab31d74822306ef5d99872dea555127cf5905f9f1bd1166a7421f4b5ca2ab",
+    "sizeBytes":  19949638,
+    "publishedAt":  "2026-12-11T13:07:31Z"
 }
