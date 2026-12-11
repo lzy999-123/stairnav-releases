@@ -1,10 +1,10 @@
 {
-    "versionCode":  11,
-    "versionName":  "2.3.3",
-    "tagName":  "v2.3.3",
-    "changelog":  "• 新增安卓多机型通用适配：3D画布按屏幕密度自适应缩放，底部改为双行自适应控制栏防止窄屏与大字号挤压，补全系统栏与挖孔屏安全区适配\n• 新增必需硬件传感器检测、Android 13+ 通知权限申请与 Android 8/9 存储兼容\n• 优化进入软件时立即先做版本检测，并支持多节点并行竞速检查更新",
-    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.3.3/StairNav-v2.3.3.apk",
-    "sha256":  "eae192494238b26955f3201355c83ea09e292b49c22cf6d07b78b5db2d63eb68",
-    "sizeBytes":  19925230,
-    "publishedAt":  "2026-12-10T13:31:27Z"
+    "versionCode":  12,
+    "versionName":  "2.3.4",
+    "tagName":  "v2.3.4",
+    "changelog":  "• 修复原地转动手机改变航向角时轨迹误移动、误计步与自由建图误识别楼梯的问题\n• 新增四级防误检步态门控（去重力竖直 ENU 冲击校验、慢/快原地转向与原地翻腕判别、两步起步行确认与 0.30s 短窗快速释放），覆盖三层导航与离线自由建图\n• 优化原地转向及停步转圈期间的 ESKF 零速阻尼（不污染加计零偏）并修复 50Hz 低频传感器同帧双步跳变问题",
+    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.3.4/StairNav-v2.3.4.apk",
+    "sha256":  "e2e17eafb67c73003fe28f73f4faee4542a7f9e9f60dc0fc8371198cb9df61f9",
+    "sizeBytes":  19934622,
+    "publishedAt":  "2026-12-11T03:53:57Z"
 }
