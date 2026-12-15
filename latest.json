@@ -1,10 +1,10 @@
 {
-    "versionCode":  16,
-    "versionName":  "2.6.0",
-    "tagName":  "v2.6.0",
-    "changelog":  "• 细化平地 S 形与室内弯曲轨迹：修复轻/中度平地 S 弯被拉直的问题，新增「平面S形自由曲线轨迹」识别与零相位航向平滑重建；混合路线走廊/房间段放宽横向走位保真，并默认开启「细轨迹」显示与单层平地高俯角视角\n• 新增「历史」运动图像与轨迹画廊：顶部新增直达「历史」入口，自动保存每次运动的轨迹 PNG 快照与 3D/2D 交互建图缓存，自动合并已有历史 CSV；支持大图预览、秒开 3D/2D 交互查看、重新反推、动态回放与一键分享图片\n• 修复进门慢走/碎步被误判为上楼的分类漏洞：修正 AutoMapBuilder 段落分类不对称阈值，消除平地概率领先或低置信上下混叠段被误判为楼梯的问题；全部 68 项 Android 单元测试与 34 条实测回归通过",
-    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.6.0/StairNav-v2.6.0.apk",
-    "sha256":  "d0078bea4106c3abf717877b20ecded825f78b716573be44c7678592554d5392",
-    "sizeBytes":  20071836,
-    "publishedAt":  "2026-12-15T04:42:43Z"
+    "versionCode":  17,
+    "versionName":  "2.6.1",
+    "tagName":  "v2.6.1",
+    "changelog":  "1. 修复历史轨迹穿模问题：将走廊与楼梯细化轨迹严格约束在墙体安全边界内，并将转弯弧与终点转圈约束在黄色平台矩形内（历史轨迹零穿墙）；2. 修复平地靠左走显示偏右的问题：新增走廊中段陀螺零偏补偿与首尾转弯余尾渐隐，单段平地改以入口初始航向为基准，消除正向零偏与左转余尾导致的反向右弓；3. 升级历史地图缓存至 V2，重新打开旧版历史记录时自动按新算法重算并刷新缩略图。",
+    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.6.1/StairNav-v2.6.1.apk",
+    "sha256":  "0d046c976e7136d29f50802d2aa8dd3c5df98bbcd87e7718653cded920b71c78",
+    "sizeBytes":  20076652,
+    "publishedAt":  "2026-12-15T05:30:30Z"
 }
