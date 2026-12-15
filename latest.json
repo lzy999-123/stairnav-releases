@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "2.6.3",
-  "tagName": "v2.6.3",
-  "changelog": "1. 优化手持摆臂和口袋计步，减少摆臂回弹、放手机入口袋时的误计。\n2. 改善慢走和停留后重新起步时的漏计。快速翻转手机后，前几步可能稍晚显示，确认连续行走后会补回。\n3. 改善快速转动手机时的建图初始姿态，让停止后建图的步数与实时计步更一致。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.6.3/StairNav-v2.6.3.apk",
-  "sha256": "a46d99eaefcf41c076886a821f3c8cde3c843cbca6b9b44b45a59f9ea7f682ee",
-  "sizeBytes": 20084756,
-  "publishedAt": "2026-12-15T10:52:34Z"
+  "versionCode": 20,
+  "versionName": "2.6.4",
+  "tagName": "v2.6.4",
+  "changelog": "1. 修复原地取放、反复晃动手机时误加步数、累计路程和高程变化的问题。\n2. 优化晃动结束后的起步识别。实时计步和停止后建图采用相同判断，部分起步会稍晚显示。\n3. 打开旧版建图记录时，如原始 CSV 仍可读取，应用会尝试重新计算。\n4. 一段 113 秒的原地晃动录制回放从误计 28 步降至 0 步，五趟人工计步录制的回放步数与上一版一致。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.6.4/StairNav-v2.6.4.apk",
+  "sha256": "18cfd96e0b9f57b7dae3f0232b4988aab526bb161463e0359c4cf3d67b907fa3",
+  "sizeBytes": 20088400,
+  "publishedAt": "2026-12-15T12:45:35Z"
 }
