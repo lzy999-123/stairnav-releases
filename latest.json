@@ -1,10 +1,10 @@
 {
-  "versionCode": 24,
-  "versionName": "2.6.8",
-  "tagName": "v2.6.8",
-  "changelog": "1. 停止采集时等待最后一条正在处理的样本写完，空记录和写入中断会明确提示。导出到公共目录失败时保留手机本地 CSV，可从「历史」查看或从「分享」导出。\n2. 新录制会记住起始楼层、地图参数、导航层和细轨迹设置。同名记录分开保存，重算失败时保留原有轨迹图。\n3. 修复三层对比中轨迹重复、部分路线超出画面和自定义走廊长度丢失的问题。回放区分当前楼层与全程摘要，平地直走不再提示已折返。\n4. 自由建图直接使用本次保存的采样数据。有效步数不足时可保留原始 CSV。单次回放和建图超过 30 分钟或 30 万条样本时会提示分段处理。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.6.8/StairNav-v2.6.8.apk",
-  "sha256": "8b951a39a8ad4f5f9a5e475b95bd39acd1ed13afd78168aafc87e01f70a3518d",
-  "sizeBytes": 20147860,
-  "publishedAt": "2026-12-16T07:09:12Z"
+  "versionCode": 26,
+  "versionName": "2.6.10",
+  "tagName": "v2.6.10",
+  "changelog": "1. 实时轨迹、回放和自由建图的主线上新增白色箭头，按行走顺序指示方向。去程和回程重合时，箭头会错开显示。点选路段后，金色箭头指示该段方向。\n2. 修复自由建图停止后部分平地 U 形路线被画成直线、连续绕行被误判为楼梯的问题。\n3. 查看旧记录时，若「历史」中显示「点击重算」，可用保留的原始 CSV 重新建图。打开「3D/2D 交互查看 → 全屏 → 俯视」即可查看平面路线和箭头。已保存的旧截图保持原样。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.6.10/StairNav-v2.6.10.apk",
+  "sha256": "6333df50064afcc6d153134eb326fedd4c1d34b34bbe2042dba83f78940a6829",
+  "sizeBytes": 20154152,
+  "publishedAt": "2026-12-16T09:24:25Z"
 }
