@@ -1,10 +1,10 @@
 {
-    "versionCode":  27,
-    "versionName":  "2.6.11",
-    "tagName":  "v2.6.11",
-    "changelog":  "1. 修复平地拐弯开门进屋时，因停顿起步或慢速转弯迈步被误过滤，导致回程与去程几乎重合的问题。\n2. 修复自由建图停止后带停顿的过门 U 形折返被压成直线、且进屋后末尾转弯被截断的问题；保持死胡同原地掉头与静止晃动 0 步判断不变。\n3. 建图缓存升级至 V6：覆盖安装后在「历史」中点带「点击重算」的旧记录，可直接用保留的原始 CSV 重新建图。",
-    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.6.11/StairNav-v2.6.11.apk",
-    "sha256":  "07dd094c68b69130f7b7cf8ee5ab7e01f816b7ac04f63c544c28f7b504f475c3",
-    "sizeBytes":  20155028,
-    "publishedAt":  "2026-12-16T10:38:52Z"
+  "versionCode": 28,
+  "versionName": "2.7.0",
+  "tagName": "v2.7.0",
+  "changelog": "## 自由建图\n- 主界面统一为自由建图，打开即可采集。实时轨迹、计步、估计路程和高差、停止后建图及历史回放都在同一流程，无需选择模式或预设楼梯。\n- 对齐加速度与陀螺仪时间戳，修正采样率变化造成的转角与步数偏差。改进停下转动手机后的航向判断，以及部分平地斜角在停止后的显示。\n- 减少部分平地路线的楼梯误报。结果分别显示估计净高差、垂直跨度和水平路程。\n\n本版通过录制回放和自动化测试。包内携带、行进中换手和息屏采集尚未真机验收。无气压时楼梯高度仍为估计值，实时和停止后的结果可能有差异。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.0/StairNav-v2.7.0.apk",
+  "sha256": "ac22bdb451884ffc9dde019068cc82d08be37f61c3c1d97b544965f4b4b0ce11",
+  "sizeBytes": 20166272,
+  "publishedAt": "2026-12-16T15:12:55Z"
 }
