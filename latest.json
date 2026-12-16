@@ -1,10 +1,10 @@
 {
-  "versionCode": 26,
-  "versionName": "2.6.10",
-  "tagName": "v2.6.10",
-  "changelog": "1. 实时轨迹、回放和自由建图的主线上新增白色箭头，按行走顺序指示方向。去程和回程重合时，箭头会错开显示。点选路段后，金色箭头指示该段方向。\n2. 修复自由建图停止后部分平地 U 形路线被画成直线、连续绕行被误判为楼梯的问题。\n3. 查看旧记录时，若「历史」中显示「点击重算」，可用保留的原始 CSV 重新建图。打开「3D/2D 交互查看 → 全屏 → 俯视」即可查看平面路线和箭头。已保存的旧截图保持原样。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.6.10/StairNav-v2.6.10.apk",
-  "sha256": "6333df50064afcc6d153134eb326fedd4c1d34b34bbe2042dba83f78940a6829",
-  "sizeBytes": 20154152,
-  "publishedAt": "2026-12-16T09:24:25Z"
+    "versionCode":  27,
+    "versionName":  "2.6.11",
+    "tagName":  "v2.6.11",
+    "changelog":  "1. 修复平地拐弯开门进屋时，因停顿起步或慢速转弯迈步被误过滤，导致回程与去程几乎重合的问题。\n2. 修复自由建图停止后带停顿的过门 U 形折返被压成直线、且进屋后末尾转弯被截断的问题；保持死胡同原地掉头与静止晃动 0 步判断不变。\n3. 建图缓存升级至 V6：覆盖安装后在「历史」中点带「点击重算」的旧记录，可直接用保留的原始 CSV 重新建图。",
+    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.6.11/StairNav-v2.6.11.apk",
+    "sha256":  "07dd094c68b69130f7b7cf8ee5ab7e01f816b7ac04f63c544c28f7b504f475c3",
+    "sizeBytes":  20155028,
+    "publishedAt":  "2026-12-16T10:38:52Z"
 }
