@@ -1,10 +1,10 @@
 {
-  "versionCode": 32,
-  "versionName": "2.7.4",
-  "tagName": "v2.7.4",
-  "changelog": "优化自由建图时手持摆臂的计步和矩形绕行，减少转身多计、短边漏步和横向漂移。连续小圈按转角与步幅估算半径，减轻圆心漂移，保留未走完的圆弧。停止建图可显示转圈方向和估计圈数。旧录制可从「演示」重新建图。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.4/StairNav-v2.7.4.apk",
-  "sha256": "8ba7f7d1d008c3d4f018546fb3b07e07c4dd7f3d973e95a568e104127090ce33",
-  "sizeBytes": 20205332,
-  "publishedAt": "2026-12-17T07:37:44Z"
+  "versionCode": 33,
+  "versionName": "2.7.5",
+  "tagName": "v2.7.5",
+  "changelog": "自由建图现在以开始时的朝向为前方，地图标出前后左右。金色箭头跟随手机朝向，原地转身也会更新，白色箭头表示行走顺序。修正持机角度变化和回放时的箭头偏差，减少沿同一矩形连续转弯时的轨迹漂移。停止后显示末段方向。可在「历史」中打开有原始 CSV 的旧记录重新建图。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.5/StairNav-v2.7.5.apk",
+  "sha256": "2af8901294bd5507df7fb779f8af45dc29b6962ba24e3b34c4bdcf48b1222896",
+  "sizeBytes": 20219964,
+  "publishedAt": "2026-12-17T08:56:02Z"
 }
