@@ -1,10 +1,10 @@
 {
-  "versionCode": 29,
-  "versionName": "2.7.1",
-  "tagName": "v2.7.1",
-  "changelog": "修复手持手机平地行走时，摆臂幅度较大导致长时间不计步、轨迹停在原地的问题。\n\n• 根据连续步伐的节奏、摆臂方向和落脚冲击确认起步，改善折返后重新起步和收步的识别。\n• 实时自由建图和停止后重建使用相同的计步逻辑，保留原地晃动和取放手机的过滤。\n• 无需选择使用者或单独校准。起步时需要连续几步确认，确认后会补显示已检测到的步子。极短行走和大幅摆臂上下楼仍可能有误差。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.1/StairNav-v2.7.1.apk",
-  "sha256": "f7311a7807e9efef7ae5c32425e62ab97e10d76e56c29ae921a20e20665691fc",
-  "sizeBytes": 20168356,
-  "publishedAt": "2026-12-16T19:18:08Z"
+  "versionCode": 30,
+  "versionName": "2.7.2",
+  "tagName": "v2.7.2",
+  "changelog": "修复平地沿原路多次折返时，实时轨迹与回放逐趟偏移、停止建图误判成 8 字曲线的问题。优化快速掉头时的步长估计，保留连续绕行和宽 U 形弯道。旧录制可点「演示」→「从已保存的 CSV 重新建图」。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.2/StairNav-v2.7.2.apk",
+  "sha256": "9bfd059396143783e740bf5f3818bd94102d39afad18ae33a7b817062c0d7762",
+  "sizeBytes": 20176496,
+  "publishedAt": "2026-12-17T05:38:19Z"
 }
