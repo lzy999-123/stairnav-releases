@@ -1,10 +1,10 @@
 {
-  "versionCode": 30,
-  "versionName": "2.7.2",
-  "tagName": "v2.7.2",
-  "changelog": "修复平地沿原路多次折返时，实时轨迹与回放逐趟偏移、停止建图误判成 8 字曲线的问题。优化快速掉头时的步长估计，保留连续绕行和宽 U 形弯道。旧录制可点「演示」→「从已保存的 CSV 重新建图」。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.2/StairNav-v2.7.2.apk",
-  "sha256": "9bfd059396143783e740bf5f3818bd94102d39afad18ae33a7b817062c0d7762",
-  "sizeBytes": 20176496,
-  "publishedAt": "2026-12-17T05:38:19Z"
+  "versionCode": 31,
+  "versionName": "2.7.3",
+  "tagName": "v2.7.3",
+  "changelog": "优化胸前持机沿矩形路线反复绕行时的计步和轨迹，区分短边、转身和停顿，减小多圈漂移。实时步数逐个显示，回放按脚步发生时间更新。旧录制可在「演示」中点「从已保存的 CSV 重新建图」。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.3/StairNav-v2.7.3.apk",
+  "sha256": "e97d824ca5483a9579b1386ed969b1ab901c40d5ac0d72e1dc4f73568b13496e",
+  "sizeBytes": 20192580,
+  "publishedAt": "2026-12-17T06:29:03Z"
 }
