@@ -1,10 +1,10 @@
 {
-    "versionCode":  35,
-    "versionName":  "2.7.7",
-    "tagName":  "v2.7.7",
-    "changelog":  "修复自然垂手大幅摆臂上下楼被误判为平地或漏步的问题：更新 6 轴动作识别模型（补充垂手摆臂平地+上下楼数据与对称步频增强），优化摆臂计步与单向楼梯段衔接识别，平地绕行与原地防误计步保持零误报。建图缓存升级为 V10，覆盖安装后在「历史」中点开保留原始 CSV 的旧记录即可自动重算。",
-    "apkUrl":  "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.7/StairNav-v2.7.7.apk",
-    "sha256":  "267cd94ba72a35161b5a58ed0e5c638060bcccc86870a85d8405f6c5d1256cae",
-    "sizeBytes":  20229868,
-    "publishedAt":  "2026-12-17T14:54:20Z"
+  "versionCode": 36,
+  "versionName": "2.7.8",
+  "tagName": "v2.7.8",
+  "changelog": "修复平地 U 形折返时回程斜穿去程、摆臂漏步导致轨迹变成直线的问题。实时自由建图在确认回程后会补全转弯段，回放和停止建图同步优化。建图结果新增去回程间距和起终点前后差估计。覆盖安装后，可在「历史」中选择保留原始 CSV 的旧记录，点「从 CSV 自由建图」重新计算。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.8/StairNav-v2.7.8.apk",
+  "sha256": "7f8337dfa6e80a48833f5722712aded027555be2f560ea15dd3bf8adffbdb89d",
+  "sizeBytes": 20245092,
+  "publishedAt": "2026-12-17T15:32:43Z"
 }
