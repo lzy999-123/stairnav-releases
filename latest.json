@@ -1,10 +1,10 @@
 {
-  "versionCode": 31,
-  "versionName": "2.7.3",
-  "tagName": "v2.7.3",
-  "changelog": "优化胸前持机沿矩形路线反复绕行时的计步和轨迹，区分短边、转身和停顿，减小多圈漂移。实时步数逐个显示，回放按脚步发生时间更新。旧录制可在「演示」中点「从已保存的 CSV 重新建图」。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.3/StairNav-v2.7.3.apk",
-  "sha256": "e97d824ca5483a9579b1386ed969b1ab901c40d5ac0d72e1dc4f73568b13496e",
-  "sizeBytes": 20192580,
-  "publishedAt": "2026-12-17T06:29:03Z"
+  "versionCode": 32,
+  "versionName": "2.7.4",
+  "tagName": "v2.7.4",
+  "changelog": "优化自由建图时手持摆臂的计步和矩形绕行，减少转身多计、短边漏步和横向漂移。连续小圈按转角与步幅估算半径，减轻圆心漂移，保留未走完的圆弧。停止建图可显示转圈方向和估计圈数。旧录制可从「演示」重新建图。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.4/StairNav-v2.7.4.apk",
+  "sha256": "8ba7f7d1d008c3d4f018546fb3b07e07c4dd7f3d973e95a568e104127090ce33",
+  "sizeBytes": 20205332,
+  "publishedAt": "2026-12-17T07:37:44Z"
 }
