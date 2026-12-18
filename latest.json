@@ -1,10 +1,10 @@
 {
-  "versionCode": 44,
-  "versionName": "2.7.16",
-  "tagName": "v2.7.16",
-  "changelog": "改进自由建图时的计步，减少走动中开始录制、手机放在前裤袋或手持摆臂时的漏步。优化平地和楼梯方向判断，减少停止后地图出现虚假高差的情况。保留原始数据的历史记录可重新建图。剧烈晃动和短楼梯仍可能出现计步或高度偏差。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.16/StairNav-v2.7.16.apk",
-  "sha256": "7ecb10ce298813525f512fd2b2607a1d5d971fd333bf7ef4398c3cc0503ea948",
-  "sizeBytes": 20370743,
-  "publishedAt": "2026-12-18T06:27:35Z"
+  "versionCode": 45,
+  "versionName": "2.7.17",
+  "tagName": "v2.7.17",
+  "changelog": "修复部分手持摆臂、下楼后折返上楼的记录中，起步平地被误判成楼梯、起终点明显错开的问题。改进实时轨迹和停止后地图的楼梯方向与转弯判断。保留原始 CSV 的历史记录可重新建图。录制开始时的剧烈晃动仍可能影响结果。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.17/StairNav-v2.7.17.apk",
+  "sha256": "b4da0afe4d6117c90e0facc96f2d7cf6ce1faabac1eec04b86bcbd63273ccd49",
+  "sizeBytes": 20374615,
+  "publishedAt": "2026-12-18T07:33:49Z"
 }
