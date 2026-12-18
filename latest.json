@@ -1,10 +1,10 @@
 {
-  "versionCode": 51,
-  "versionName": "2.7.23",
-  "tagName": "v2.7.23",
-  "changelog": "修复平地绕窄矩形多圈时轨迹逐圈偏移、连续直角被误判为掉头的问题。改进实时轨迹与停止后重建，保留转角中途停止的实际进度。历史记录有原始数据时可重新计算。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.23/StairNav-v2.7.23.apk",
-  "sha256": "6c85422d10d62c11cf923d7f78bc3380b54ae5d2692e70c3c93b8b6f12f6394f",
-  "sizeBytes": 20417124,
-  "publishedAt": "2026-12-18T15:25:44Z"
+  "versionCode": 52,
+  "versionName": "2.7.24",
+  "tagName": "v2.7.24",
+  "changelog": "修复直行平地与楼梯无转向衔接时的首尾平地漏检及台阶数偏多问题：停后重建综合辅助平地共识与局部重力分解水平/竖直加速度比拆分边缘平地，避免后续同向合并吞掉已确认平地，并补充回归测试。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.24/StairNav-v2.7.24.apk",
+  "sha256": "9a4b5d38b6e0ad09814cef70869ae94e93f148302ea5dab889f591278cb32b9f",
+  "sizeBytes": 20421856,
+  "publishedAt": "2026-12-18T19:24:17Z"
 }
