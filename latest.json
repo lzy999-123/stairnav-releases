@@ -1,10 +1,10 @@
 {
-  "versionCode": 48,
-  "versionName": "2.7.20",
-  "tagName": "v2.7.20",
-  "changelog": "修复手持手机从平地直入楼梯、下楼一层后在走廊掉头再上楼时，轨迹被画成全程平地或连续上楼的问题。改善摆臂减弱时的漏步识别。实时轨迹会根据回程信息修正。保留原始 CSV 的旧记录可在「历史」中选择「从 CSV 自由建图」重新计算。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.20/StairNav-v2.7.20.apk",
-  "sha256": "bdfa76259f774fa07088bcedb3938f5d01d22f99d1f7c530c17eccb3fb5d4710",
-  "sizeBytes": 20397007,
-  "publishedAt": "2026-12-18T12:48:44Z"
+  "versionCode": 50,
+  "versionName": "2.7.22",
+  "tagName": "v2.7.22",
+  "changelog": "改善手持转弯进楼梯后单程下楼、下楼再返回的识别，减少丢帧和摆臂造成的漏判。修复部分平地跑道弯、带停顿弧线被误判为上楼的问题。保留原始 CSV 的历史记录可重新建图。运动中途开始录制及短楼梯仍可能误判。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.22/StairNav-v2.7.22.apk",
+  "sha256": "5d50181ff268660657973f938a5dcc95d4d8b49191e9e07f2a2d7218ff7c102f",
+  "sizeBytes": 20406884,
+  "publishedAt": "2026-12-18T14:29:04Z"
 }
