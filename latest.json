@@ -1,10 +1,10 @@
 {
-  "versionCode": 40,
-  "versionName": "2.7.12",
-  "tagName": "v2.7.12",
-  "changelog": "优化自由建图中的平地 U 形折返、出门转弯和上下楼往返。改进手持与口袋步态识别，减少原地转动误计步和连续绕圈误报楼梯。改善慢圈、大小 8 字与 S 弯的轨迹显示，保留未走完的圆弧。复杂变速和连续急转仍可能存在偏差。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.12/StairNav-v2.7.12.apk",
-  "sha256": "fb1668c55bb658905e3b24019140093dca90d7681ad8f9c56d9c491d3e3c1cb5",
-  "sizeBytes": 20319444,
-  "publishedAt": "2026-12-17T18:56:12Z"
+  "versionCode": 41,
+  "versionName": "2.7.13",
+  "tagName": "v2.7.13",
+  "changelog": "改进手持和裤袋步态识别，减少部分起步漏计。优化起步就在楼梯上的方向判断，修正部分短梯段按默认 14 级估算导致的高差放大。手持短楼梯、口袋剧烈晃动和连续上下楼仍可能出现漏步或高度偏差。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.13/StairNav-v2.7.13.apk",
+  "sha256": "fca1f3a2a0e72568692618f9a62215f4e3f043fbded50ae0f694f7650068eafa",
+  "sizeBytes": 20362171,
+  "publishedAt": "2026-12-18T01:56:37Z"
 }
