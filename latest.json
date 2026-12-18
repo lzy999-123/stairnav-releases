@@ -1,10 +1,10 @@
 {
-  "versionCode": 41,
-  "versionName": "2.7.13",
-  "tagName": "v2.7.13",
-  "changelog": "改进手持和裤袋步态识别，减少部分起步漏计。优化起步就在楼梯上的方向判断，修正部分短梯段按默认 14 级估算导致的高差放大。手持短楼梯、口袋剧烈晃动和连续上下楼仍可能出现漏步或高度偏差。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.13/StairNav-v2.7.13.apk",
-  "sha256": "fca1f3a2a0e72568692618f9a62215f4e3f043fbded50ae0f694f7650068eafa",
-  "sizeBytes": 20362171,
-  "publishedAt": "2026-12-18T01:56:37Z"
+  "versionCode": 44,
+  "versionName": "2.7.16",
+  "tagName": "v2.7.16",
+  "changelog": "改进自由建图时的计步，减少走动中开始录制、手机放在前裤袋或手持摆臂时的漏步。优化平地和楼梯方向判断，减少停止后地图出现虚假高差的情况。保留原始数据的历史记录可重新建图。剧烈晃动和短楼梯仍可能出现计步或高度偏差。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.16/StairNav-v2.7.16.apk",
+  "sha256": "7ecb10ce298813525f512fd2b2607a1d5d971fd333bf7ef4398c3cc0503ea948",
+  "sizeBytes": 20370743,
+  "publishedAt": "2026-12-18T06:27:35Z"
 }
