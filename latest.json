@@ -1,10 +1,10 @@
 {
-  "versionCode": 52,
-  "versionName": "2.7.24",
-  "tagName": "v2.7.24",
-  "changelog": "修复直行平地与楼梯无转向衔接时的首尾平地漏检及台阶数偏多问题：停后重建综合辅助平地共识与局部重力分解水平/竖直加速度比拆分边缘平地，避免后续同向合并吞掉已确认平地，并补充回归测试。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.24/StairNav-v2.7.24.apk",
-  "sha256": "9a4b5d38b6e0ad09814cef70869ae94e93f148302ea5dab889f591278cb32b9f",
-  "sizeBytes": 20421856,
-  "publishedAt": "2026-12-18T19:24:17Z"
+  "versionCode": 53,
+  "versionName": "2.7.25",
+  "tagName": "v2.7.25",
+  "changelog": "修复摆臂平地 U 形行走轨迹塌缩为直线的问题：改进 WalkedReturn 在交替摆臂下的航向中心估计、提前弱摆臂峰值衔接与转身步幅/置信度阈值；避免起步放手过渡在水平加速度占优时误触发摇晃冷却并提前终止 U 形检测；地图缓存升至 V27，打开历史记录可自动重绘。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.25/StairNav-v2.7.25.apk",
+  "sha256": "8a5c6b42459e8c2b4d17b311b9bda405e39e7c81c440116d0c7baba90950516d",
+  "sizeBytes": 20422016,
+  "publishedAt": "2026-12-19T06:40:19Z"
 }
