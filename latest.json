@@ -1,10 +1,10 @@
 {
-  "versionCode": 53,
-  "versionName": "2.7.25",
-  "tagName": "v2.7.25",
-  "changelog": "修复摆臂平地 U 形行走轨迹塌缩为直线的问题：改进 WalkedReturn 在交替摆臂下的航向中心估计、提前弱摆臂峰值衔接与转身步幅/置信度阈值；避免起步放手过渡在水平加速度占优时误触发摇晃冷却并提前终止 U 形检测；地图缓存升至 V27，打开历史记录可自动重绘。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.25/StairNav-v2.7.25.apk",
-  "sha256": "8a5c6b42459e8c2b4d17b311b9bda405e39e7c81c440116d0c7baba90950516d",
-  "sizeBytes": 20422016,
-  "publishedAt": "2026-12-19T06:40:19Z"
+  "versionCode": 54,
+  "versionName": "2.7.26",
+  "tagName": "v2.7.26",
+  "changelog": "修复摆臂 U 形往返起终点偏离问题：1) 对非跑跳/非楼梯场景下孤立的强上抛旋转冲击（如停步抬手拿手机）增加 220 ms 延迟确认，避免抬手机动作误计为多走一步；2) 在确认前几步后按时间窗与相反 3D 摆臂方向恢复起走放下手机时漏检的首步，降低去返程步数不对称导致的纵向超调；3) 历史地图缓存升至 V28，自动重算旧记录。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.26/StairNav-v2.7.26.apk",
+  "sha256": "ab61b72cd15e85a0d2ce1d7a36f4da667af0a9d3f3217c5023ba2d08f26b5f9f",
+  "sizeBytes": 20427180,
+  "publishedAt": "2026-12-19T07:38:36Z"
 }
