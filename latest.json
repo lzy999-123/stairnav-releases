@@ -1,10 +1,10 @@
 {
-  "versionCode": 54,
-  "versionName": "2.7.26",
-  "tagName": "v2.7.26",
-  "changelog": "修复摆臂 U 形往返起终点偏离问题：1) 对非跑跳/非楼梯场景下孤立的强上抛旋转冲击（如停步抬手拿手机）增加 220 ms 延迟确认，避免抬手机动作误计为多走一步；2) 在确认前几步后按时间窗与相反 3D 摆臂方向恢复起走放下手机时漏检的首步，降低去返程步数不对称导致的纵向超调；3) 历史地图缓存升至 V28，自动重算旧记录。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.26/StairNav-v2.7.26.apk",
-  "sha256": "ab61b72cd15e85a0d2ce1d7a36f4da667af0a9d3f3217c5023ba2d08f26b5f9f",
-  "sizeBytes": 20427180,
-  "publishedAt": "2026-12-19T07:38:36Z"
+  "versionCode": 58,
+  "versionName": "2.7.30",
+  "tagName": "v2.7.30",
+  "changelog": "统一实时普通与细轨迹的计步、转向、高度和里程计算。回放结束与停录重建共用确认结果。16 米平地直线回放仍有样本超出 30 厘米误差。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.30/StairNav-v2.7.30.apk",
+  "sha256": "209efd4e4f56d7ad782e219cd1ded27b0ad147d042ee43f658605f08523a0146",
+  "sizeBytes": 20433988,
+  "publishedAt": "2026-12-19T12:49:51Z"
 }
