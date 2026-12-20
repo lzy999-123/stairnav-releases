@@ -1,10 +1,10 @@
 {
-  "versionCode": 60,
-  "versionName": "2.7.32",
-  "tagName": "v2.7.32",
-  "changelog": "修复短距离平地转弯后下楼漏识别、折返上楼后起终点楼层不一致的问题。优化中途停录时的高度估计，保留回到原楼层后越过起点的轨迹。减少矩形绕行时的掉头误判，改善手持计步和连续直走测距。71 份有路线参照的实录均通过实时与停录回放检查。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.32/StairNav-v2.7.32.apk",
-  "sha256": "f7e05290400b632b3b0c44f4f437e6199565540844c963dac29654a739b9199c",
-  "sizeBytes": 20446872,
-  "publishedAt": "2026-12-20T08:27:36Z"
+  "versionCode": 61,
+  "versionName": "2.7.33",
+  "tagName": "v2.7.33",
+  "changelog": "修复进入楼梯前和离开楼梯后短距离平地被并入楼梯的问题。改善出楼梯转弯后的漏步，轨迹详情可分别显示转角前后的步数。修正部分双梯段楼梯的实时统计。更新后，打开仍有原始 CSV 的历史记录即可重新计算轨迹。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.33/StairNav-v2.7.33.apk",
+  "sha256": "f3fb3202d0ecd102d2f064a5ba3cc0831d2f65e7d699cdbc1e69fec3d2972d2d",
+  "sizeBytes": 20457724,
+  "publishedAt": "2026-12-20T15:58:31Z"
 }
