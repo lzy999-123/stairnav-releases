@@ -1,10 +1,10 @@
 {
-  "versionCode": 62,
-  "versionName": "2.7.34",
-  "tagName": "v2.7.34",
-  "changelog": "修复平面 8 字轨迹因交叉直行段触发折返检测而被误判为平地 U 形转弯的问题，并同步清理对应掉头计数。更新后，打开仍有原始 CSV 的历史记录即可按新版算法自动重算轨迹。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.34/StairNav-v2.7.34.apk",
-  "sha256": "0f18f076a8328d1c3357f918b7e378da77497ffaa5fe2e3ca0ae9cd85dbaf44d",
-  "sizeBytes": 20458460,
-  "publishedAt": "2026-12-21T15:28:58Z"
+  "versionCode": 63,
+  "versionName": "2.7.35",
+  "tagName": "v2.7.35",
+  "changelog": "修复先走平地再沿同一方向上楼时，停录或导入后起点平地轨迹消失的问题。更新后，在“历史”中打开仍有原始 CSV 的记录，即可自动重算轨迹。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.35/StairNav-v2.7.35.apk",
+  "sha256": "b9dd6ee457abe3a0dd10e22138322a178d407301016e40360b416c13b9acc6ef",
+  "sizeBytes": 20460424,
+  "publishedAt": "2026-12-22T18:42:45Z"
 }
