@@ -1,10 +1,10 @@
 {
-  "versionCode": 64,
-  "versionName": "2.7.36",
-  "tagName": "v2.7.36",
-  "changelog": "优化走廊接楼梯的往返轨迹。结合步态和平台转向识别下楼、低层平地掉头和返程上楼，保留起点及终点走廊。更新后，在“历史”中打开仍保有原始 CSV 的记录即可重算。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.36/StairNav-v2.7.36.apk",
-  "sha256": "465127efa773c86007866a9518af4a48efcc67bcc849a08b48b6b320d9b56c0a",
-  "sizeBytes": 20469068,
-  "publishedAt": "2026-12-24T15:12:07Z"
+  "versionCode": 65,
+  "versionName": "2.7.37",
+  "tagName": "v2.7.37",
+  "changelog": "修复直行平台楼梯轨迹分段，保留开头与结尾平地脚步，修正手持下楼方向识别",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.37/StairNav-v2.7.37.apk",
+  "sha256": "0a45b1b4bf732b592fe48b216d539149cf49bf0524b9fdebc345ae1a995a17d2",
+  "sizeBytes": 20474892,
+  "publishedAt": "2026-12-27T15:22:44Z"
 }
