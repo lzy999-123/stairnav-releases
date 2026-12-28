@@ -1,10 +1,10 @@
 {
-  "versionCode": 69,
-  "versionName": "2.7.41",
-  "tagName": "v2.7.41",
-  "changelog": "修复手持手机两次上下楼时，短直行平台信号较弱、转弯漏步导致整段轨迹漂移的问题。利用步态与连续航向识别平台和左右分道，保留最后上楼后的步行掉头。也改善降采样和中途停止时的建图。保留原始 CSV 的旧记录可在历史记录中打开重算。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.41/StairNav-v2.7.41.apk",
-  "sha256": "e11bed3c57f9bb1bb54c29e79c9f2d6391ef51ea88dc9c20312c287e19824714",
-  "sizeBytes": 20494732,
-  "publishedAt": "2026-12-28T03:46:51Z"
+  "versionCode": 70,
+  "versionName": "2.7.42",
+  "tagName": "v2.7.42",
+  "changelog": "- 改善手持摆臂通过直行平台时的分段识别。结合步态和竖向速度变化复核平台，减少两侧往返被画成 U 型楼梯的情况。\n- 实时轨迹和停录建图均使用新的平台复核。历史记录保留原始 CSV 时可重新建图。\n\n已通过 313 项 Android 自动化测试。部分中途停录、采样异常或走完后长时间等待仍可能影响楼层估计。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.42/StairNav-v2.7.42.apk",
+  "sha256": "abb4f55616e6e9036d70899c37c1b5f80040dd7968517e0fadceb763ace78744",
+  "sizeBytes": 20496288,
+  "publishedAt": "2026-12-28T04:45:15Z"
 }
