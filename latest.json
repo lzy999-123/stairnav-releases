@@ -1,10 +1,10 @@
 {
-  "versionCode": 68,
-  "versionName": "2.7.40",
-  "tagName": "v2.7.40",
-  "changelog": "修复手持手机反复上下楼时，转弯步间隔较长或航向短暂偏移引起的高度和侧向漂移。改善短平地、直行平台及中途停止时的分段，保留最后一次上楼后步行掉头的轨迹。优化甩手起步时的姿态估计。保留原始 CSV 的旧记录可在历史记录中打开重算。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.40/StairNav-v2.7.40.apk",
-  "sha256": "17727b370af0a56ef1b61bb700cc2c25b56c16a5a635ed94fcf55bf202f54055",
-  "sizeBytes": 20487564,
-  "publishedAt": "2026-12-28T03:10:19Z"
+  "versionCode": 69,
+  "versionName": "2.7.41",
+  "tagName": "v2.7.41",
+  "changelog": "修复手持手机两次上下楼时，短直行平台信号较弱、转弯漏步导致整段轨迹漂移的问题。利用步态与连续航向识别平台和左右分道，保留最后上楼后的步行掉头。也改善降采样和中途停止时的建图。保留原始 CSV 的旧记录可在历史记录中打开重算。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.41/StairNav-v2.7.41.apk",
+  "sha256": "e11bed3c57f9bb1bb54c29e79c9f2d6391ef51ea88dc9c20312c287e19824714",
+  "sizeBytes": 20494732,
+  "publishedAt": "2026-12-28T03:46:51Z"
 }
