@@ -1,10 +1,10 @@
 {
-  "versionCode": 67,
-  "versionName": "2.7.39",
-  "tagName": "v2.7.39",
-  "changelog": "修复手持手机多次上下楼时下楼误判为走廊、楼层连续累加的问题。保留起终点短平地和中间直行平台，区分端部掉头与两侧分道往返。改善中途停止时的轨迹和文字说明。旧记录保留原始 CSV 时可在历史记录中点击重算。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.39/StairNav-v2.7.39.apk",
-  "sha256": "bc945dbf1994b6dd0de284ae00797df9309de436b30f2a49958409e2b7e143bc",
-  "sizeBytes": 20482520,
-  "publishedAt": "2026-12-28T02:34:54Z"
+  "versionCode": 68,
+  "versionName": "2.7.40",
+  "tagName": "v2.7.40",
+  "changelog": "修复手持手机反复上下楼时，转弯步间隔较长或航向短暂偏移引起的高度和侧向漂移。改善短平地、直行平台及中途停止时的分段，保留最后一次上楼后步行掉头的轨迹。优化甩手起步时的姿态估计。保留原始 CSV 的旧记录可在历史记录中打开重算。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.40/StairNav-v2.7.40.apk",
+  "sha256": "17727b370af0a56ef1b61bb700cc2c25b56c16a5a635ed94fcf55bf202f54055",
+  "sizeBytes": 20487564,
+  "publishedAt": "2026-12-28T03:10:19Z"
 }
