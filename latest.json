@@ -1,10 +1,10 @@
 {
-  "versionCode": 72,
-  "versionName": "2.7.44",
-  "tagName": "v2.7.44",
-  "changelog": "修复直跑楼梯往返时第二趟下楼误判为上楼的问题，恢复两侧梯段、直行平台和上下层折返。改善较低采样率下的分段和停录建图。保留原始 CSV 的历史轨迹可以重新反推。",
-  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.44/StairNav-v2.7.44.apk",
-  "sha256": "cf28793a497dadc7acc9a993edf2907f49f6ed7ab97fdd3f5cb6976bbebcf8c3",
-  "sizeBytes": 20500928,
-  "publishedAt": "2026-12-28T06:22:35Z"
+  "versionCode": 73,
+  "versionName": "2.7.45",
+  "tagName": "v2.7.45",
+  "changelog": "改善直跑楼梯往返建图。结合平台前后的竖向速度、步态和实际转向，修复部分往返路线被判成连续上楼的问题。",
+  "apkUrl": "https://github.com/lzy999-123/stairnav-releases/releases/download/v2.7.45/StairNav-v2.7.45.apk",
+  "sha256": "b98a9401c509225628746069901e7d97f8aa8bd183257daa1ef74aa59d3f36f9",
+  "sizeBytes": 20504156,
+  "publishedAt": "2026-12-28T06:57:48Z"
 }
